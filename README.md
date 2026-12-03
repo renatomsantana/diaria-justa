@@ -70,3 +70,11 @@ Baixe `listings.csv.gz` do Rio em [Inside Airbnb](https://insideairbnb.com/get-t
 
 [Inside Airbnb](https://insideairbnb.com/), licença
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Testes
+
+```
+python -m pytest
+```
+
+Rodam também a cada push, via GitHub Actions.
